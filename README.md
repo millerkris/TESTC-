@@ -63,18 +63,6 @@ Date;ExecutionTime;Value
 Возвращает 10 последних записей по дате для указанного файла.
 
 
-## Запуск
-
-1. Поставить PostgreSQL, создать базу `TestTaskDb`
-
-2. В `appsettings.json` указать пароль:
-```json
-"DefaultConnection": "Host=localhost;Database=TestTaskDb;Username=postgres;Password=твой_пароль"
-Применить миграции:
-
-bash
-cd TestTask.Api
-dotnet ef database update --context AppDbContext --project ../TestTask.Infrastructure/TestTask.Infrastructure.csproj
 Запустить:
 
 bash
@@ -82,7 +70,7 @@ dotnet run
 Swagger: http://localhost:5253/swagger
 
 Структура
-
+text
 TestTask.Api/          — контроллеры, middleware
 TestTask.Application/  — сервисы, DTO, валидация
 TestTask.Domain/       — сущности
@@ -92,10 +80,11 @@ csv
 2024-01-01T10-00-00.0000Z;5.5;10.2
 2024-01-01T10-01-00.0000Z;3.2;15.7
 2024-01-01T10-02-00.0000Z;2.1;8.9
+text
 
+---
 
-
-## ✅ Команды для Git
+## Команды для Git
 
 ```bash
 git add README.md
