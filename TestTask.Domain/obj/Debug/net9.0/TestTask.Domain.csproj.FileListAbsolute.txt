@@ -1,0 +1,11 @@
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\bin\Debug\net9.0\TestTask.Domain.deps.json
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\bin\Debug\net9.0\TestTask.Domain.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\bin\Debug\net9.0\TestTask.Domain.pdb
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.AssemblyInfo.cs
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\refint\TestTask.Domain.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\TestTask.Domain.pdb
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Domain\obj\Debug\net9.0\ref\TestTask.Domain.dll

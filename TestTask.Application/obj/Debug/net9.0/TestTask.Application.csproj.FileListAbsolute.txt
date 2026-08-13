@@ -1,0 +1,15 @@
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\bin\Debug\net9.0\TestTask.Application.deps.json
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\bin\Debug\net9.0\TestTask.Application.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\bin\Debug\net9.0\TestTask.Application.pdb
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\bin\Debug\net9.0\TestTask.Domain.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\bin\Debug\net9.0\TestTask.Domain.pdb
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.AssemblyInfo.cs
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.52EE827F.Up2Date
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\refint\TestTask.Application.dll
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\TestTask.Application.pdb
+C:\Users\Пользователь\Desktop\TestC#\TestTask.Application\obj\Debug\net9.0\ref\TestTask.Application.dll

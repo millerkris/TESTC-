@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09A21DD5-A313-44AB-A149-07E4CC1F853D}|TestTask.Domain\\TestTask.Domain.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.domain\\entities\\valuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09A21DD5-A313-44AB-A149-07E4CC1F853D}|TestTask.Domain\\TestTask.Domain.csproj|solutionrelative:testtask.domain\\entities\\valuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09A21DD5-A313-44AB-A149-07E4CC1F853D}|TestTask.Domain\\TestTask.Domain.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.domain\\entities\\resultrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09A21DD5-A313-44AB-A149-07E4CC1F853D}|TestTask.Domain\\TestTask.Domain.csproj|solutionrelative:testtask.domain\\entities\\resultrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\interfaces\\ivalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\interfaces\\ivalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\dtos\\valueresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\dtos\\valueresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\dtos\\uploadfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\dtos\\uploadfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\dtos\\resultresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\dtos\\resultresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\testc#\\testtask.application\\dtos\\resultfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A4130F-0464-48FB-8CD0-AD91E48F2740}|TestTask.Application\\TestTask.Application.csproj|solutionrelative:testtask.application\\dtos\\resultfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValueRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Domain\\Entities\\ValueRecord.cs",
+              "RelativeDocumentMoniker": "TestTask.Domain\\Entities\\ValueRecord.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Domain\\Entities\\ValueRecord.cs",
+              "RelativeToolTip": "TestTask.Domain\\Entities\\ValueRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:11:01.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Domain\\Entities\\ResultRecord.cs",
+              "RelativeDocumentMoniker": "TestTask.Domain\\Entities\\ResultRecord.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Domain\\Entities\\ResultRecord.cs",
+              "RelativeToolTip": "TestTask.Domain\\Entities\\ResultRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:59.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Class1.cs",
+              "RelativeToolTip": "TestTask.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:54.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IValueService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Interfaces\\IValueService.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\Interfaces\\IValueService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Interfaces\\IValueService.cs",
+              "RelativeToolTip": "TestTask.Application\\Interfaces\\IValueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:52.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IResultService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Interfaces\\IResultService.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\Interfaces\\IResultService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\Interfaces\\IResultService.cs",
+              "RelativeToolTip": "TestTask.Application\\Interfaces\\IResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:50.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValueResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ValueResponseDto.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\DTOs\\ValueResponseDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ValueResponseDto.cs",
+              "RelativeToolTip": "TestTask.Application\\DTOs\\ValueResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:47.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UploadFileDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\UploadFileDto.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\DTOs\\UploadFileDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\UploadFileDto.cs",
+              "RelativeToolTip": "TestTask.Application\\DTOs\\UploadFileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:43.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResultResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ResultResponseDto.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\DTOs\\ResultResponseDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ResultResponseDto.cs",
+              "RelativeToolTip": "TestTask.Application\\DTOs\\ResultResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:40.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResultFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ResultFilterDto.cs",
+              "RelativeDocumentMoniker": "TestTask.Application\\DTOs\\ResultFilterDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\TestC#\\TestTask.Application\\DTOs\\ResultFilterDto.cs",
+              "RelativeToolTip": "TestTask.Application\\DTOs\\ResultFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T08:10:35.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
